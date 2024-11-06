@@ -1,14 +1,3 @@
-import cmath
-def find_roots(a,b,c):
-  discriminant = b**2 - 4*a*c
-  root1= (-b + cmath.sqrt(discriminant))/(2*a)
-  root2 = (-b - cmath.sqrt(discriminant))/(2*a)
-  return root1,root2
-a= float(input("enter the coefficiant a:"))
-b= float(input("enter the coefficient b:"))
-c = float(input("enter the coefficient c:"))
-if a ==0:
-   print("this is not a quadratic equation(a should not be 0)")
-else:
-    root1, root2 = find_roots(a,b,c)
-    print(f"the roots are {root1} and {root2}")
+![Screenshot from 2024-11-06 09-58-56](https://github.com/user-attachments/assets/3f79b56d-c669-4146-99d3-281c2fb132cf)
+![](file:///home/ramanujan/Pictures/Screenshots/Screenshot%20from%202024-11-06%2009-58-56.png)
+![](file:///home/ramanujan/Pictures/Screenshots/Screenshot%20from%202024-11-06%2010-00-51.png)
